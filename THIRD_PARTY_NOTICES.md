@@ -55,5 +55,4 @@ up.
   (<https://github.com/LM1LC3N7/gladys-nrgkick>); the self-signed certificate
   of the TLS tests (`test/fixtures/selfSigned.js`) comes from gladys-my-pv.
 
-Alfen and Eve are trademarks of Alfen N.V. This project is not affiliated
-with, endorsed by or supported by Alfen.
+Alfen and its logo are trademarks of Alfen N.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alfen N.V.

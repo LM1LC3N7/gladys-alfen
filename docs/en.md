@@ -205,3 +205,5 @@ Gladys shows "Command sent, without confirmation".
 Port of [alfen_wallbox](https://github.com/leeyuentuen/alfen_wallbox)
 (leeyuentuen, MIT), the Alfen integration of Home Assistant. Index guard
 taken from the P1 Monitor integration. Apache-2.0 license.
+
+Alfen and its logo are trademarks of Alfen N.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alfen N.V.

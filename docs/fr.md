@@ -220,3 +220,5 @@ Gladys affiche « Commande envoyée, sans confirmation ».
 Portage de [alfen_wallbox](https://github.com/leeyuentuen/alfen_wallbox)
 (leeyuentuen, MIT), l'intégration Alfen de Home Assistant. Garde de l'index
 reprise de l'intégration P1 Monitor. Licence Apache-2.0.
+
+Alfen et son logo sont des marques de Alfen N.V. Cette intégration est non officielle, sans lien avec Alfen N.V ni approuvée par Alfen N.V.

@@ -78,6 +78,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; only a general copyright clause in https://alfen.com/en/disclaimer (no logo clause); logo is the inline SVG (white) of the header of https://alfen.com/en, on a dark card
 - **SDK `^0.16.0`** (2026-11-03, migration wave 6): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the device carries
   `should_poll: false`). Every feature already had a numeric `min` and `max`
